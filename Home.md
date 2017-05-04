@@ -1,1 +1,4 @@
-Welcome to the design-patterns wiki!
+# 简介
+* 设计模式是一套被反复使用、为多数人知晓、经过分类编目的、代码设计经验的总结。
+* 使用设计模式的目的：为了［ 代码重用 ］ [Cmd Markdown 简明语法手册][1]
+
